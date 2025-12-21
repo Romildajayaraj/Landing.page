@@ -1,0 +1,401 @@
+
+  <style>
+    html {
+  scroll-behavior: smooth;
+}
+    body {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+      background-color: #f7f7f7;
+    }
+
+    nav {
+  background-color: black;
+  color: white;
+  padding: 20px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  width: 100%;
+  box-sizing: border-box; /* ✅ ensures padding is included in the width */
+}
+
+nav h1 {
+      margin: 0;
+      font-size: 40px;
+      font-family: cursive;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 15px;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav ul li {
+      position: relative;
+    }
+
+    nav ul li a {
+      color: navy;
+      text-decoration: none;
+      font-family: 'Lucida Sans', sans-serif;
+      font-size: 18px;
+      padding: 8px 16px;
+      background-color: beige;
+      border-radius: 20px;
+      transition: background 0.3s;
+    }
+    nav ul li a.active {
+  background-color: cornflowerblue;
+  color: white;
+}
+  nav ul li a:hover {
+      background-color: cornflowerblue;
+    }
+
+    .dropdown-content {
+  display: none;
+  position: absolute;
+  top: 100%; /* was 140%, now directly under */
+  left: 0;
+  background-color: white;
+  min-width: 160px;
+  z-index: 1;
+}
+
+    .dropdown-content li a {
+      padding: 10px 15px;
+      display: block;
+      color: navy;
+    }
+
+    .dropdown:hover .dropdown-content {
+      display: block;
+    }
+
+   .hero {
+  background-color: cadetblue;
+  padding: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.adopt-message {
+  flex: 1;
+  font-size: 24px;
+  color: white;
+  font-family: 'Segoe UI', sans-serif;
+  line-height: 1.6;
+  max-width: 600px;
+  padding-left: 60px;
+  padding-bottom:125px; /* reduced from 200px */
+}
+
+.hero h2 {
+  font-size: 36px;
+  font-family: cursive;
+  margin-bottom: 15px;
+  color: white;
+  padding-top: 60px; /* reduced from 100px */
+}
+
+
+.dog-gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  align-items: center;
+  width: 480px;
+  padding-top: 20px;
+}
+
+  .dog-photo, .cat-photo {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 4px solid white;
+  box-shadow: 0 0 15px 5px rgba(255, 215, 0, 0.6);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.dog-photo:hover, .cat-photo:hover {
+  transform: scale(1.15);
+  box-shadow: 0 0 25px 10px rgba(255, 140, 0, 0.8);
+}
+
+    .dog-photo img, .cat-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+#contact {
+  padding: 60px;
+  background-color: #f2f2f2;
+  text-align: center;
+}
+
+#contact h2 {
+  font-size: 36px;
+  color: #444;
+  margin-bottom: 30px;
+}
+
+#contact form {
+  max-width: 500px;
+  margin: auto;
+}
+
+#contact input,
+#contact textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+}
+
+#contact button {
+  padding: 10px 20px;
+  background-color: black;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+#contact button:hover {
+  background-color: #333;
+}
+.breeds{
+    background-color: lightpink;
+    margin: 0;
+    padding: 0;
+}
+.breed-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 50px;
+}
+
+.breed-card {
+  background: linear-gradient(135deg, lightblue,cornflowerblue);
+  border-radius: 20px;
+  padding: 25px;
+  width: 270px;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  transition: transform 0.4s, box-shadow 0.4s;
+  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  position: relative;
+  overflow: hidden;
+}
+
+.breed-card::before {
+  content: "";
+  position: absolute;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle at center, rgba(255, 255, 255, 0.1), transparent);
+  top: -50%;
+  left: -50%;
+  transform: rotate(25deg);
+  animation: glowmove 6s linear infinite;
+  z-index: 0;
+}
+
+@keyframes glowmove {
+  0% { transform: translate(-50%, -50%) rotate(0deg); }
+  100% { transform: translate(-50%, -50%) rotate(360deg); }
+}
+.breed-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+.breed-card button {
+  margin-top: 10px;
+  background-color: #ff7043;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.breed-card button:hover {
+  background-color: #e55b2b;
+}
+.adopt-btn {
+  display: inline-block;
+  background-color: #ff9800;
+  color: white;
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.adopt-btn:hover {
+  background-color: #e68900;
+}
+
+
+.about-section {
+  background-color: #e0f7fa; /* soft teal background */
+  padding: 60px 80px;
+  color: #333;
+  font-family: 'Segoe UI', sans-serif;
+  font-size: 20px;
+  max-width: 100%;
+  box-sizing: border-box;
+  display: flex; /* make side-by-side layout */
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px; /* space between text and image */
+  flex-direction: column;
+}
+
+.about-content {
+  flex: 1;
+  text-align: left; /* align text properly */
+}
+
+.about-section img {
+  flex: 1;
+  max-width: 100%;
+  height:300px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+.pet-gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.adopt-section {
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #fff8f0;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.adopt-section h2 {
+  text-align: center;
+  color: #ff6f61;
+  margin-bottom: 20px;
+}
+
+/* Smooth scrolling for link navigation */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Adopt Form Section Styling */
+#adopt-form {
+  background: linear-gradient(135deg, #fdfcfb, #e2d1c3);
+  padding: 40px;
+  border-radius: 15px;
+  max-width: 500px;
+  margin: 50px auto;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Heading */
+#adopt-form h2 {
+  text-align: center;
+  color: #4CAF50;
+  font-size: 28px;
+  margin-bottom: 25px;
+  text-shadow: 1px 1px 0px #fff;
+}
+
+/* Labels */
+#adopt-form label {
+  display: block;
+  margin-top: 15px;
+  font-weight: 600;
+  color: #333;
+}
+
+/* Input & Select Styling */
+#adopt-form input,
+#adopt-form select,
+#adopt-form textarea {
+  width: 100%;
+  padding: 12px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 15px;
+  box-sizing: border-box;
+  transition: all 0.3s ease;
+  outline: none;
+}
+
+/* Input focus effect */
+#adopt-form input:focus,
+#adopt-form select:focus,
+#adopt-form textarea:focus {
+  border-color: #4CAF50;
+  box-shadow: 0 0 8px rgba(76, 175, 80, 0.4);
+}
+
+/* Submit Button */
+#adopt-form button {
+  width: 100%;
+  padding: 14px;
+  background: linear-gradient(90deg, #4CAF50, #45a049);
+  color: white;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  margin-top: 20px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Button Hover Effect */
+#adopt-form button:hover {
+  background: linear-gradient(90deg, #45a049, #4CAF50);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(76, 175, 80, 0.4);
+}
+/* Responsive layout */
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 16px;
+}
+
+/* Media queries */
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+
+  </style>
