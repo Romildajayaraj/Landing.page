@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Trabook</title>
+    <link rel="icon" type="image/png" href="images/logo.png">
+    <style>
+        *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background:#fff;
+    color:#222;
+}
+
+/* NAVBAR */
+.navbar{
+    width:90%;
+    margin:auto;
+    padding:25px 0;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+nav a{
+    margin:0 15px;
+    text-decoration:none;
+    color:#333;
+}
+
+/* HERO */
+.hero{
+    padding:60px 0;
+}
+
+.hero-container{
+    width:90%;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.hero-text{
+    width:45%;
+}
+
+.hero-text h1{
+    font-size:48px;
+    line-height:1.2;
+}
+
+.hero-text span{
+    color:#ff7a18;
+}
+
+.hero-text p{
+    margin:25px 0;
+    color:#666;
+}
+
+.hero-text button{
+    padding:14px 28px;
+    border:2px solid #ff7a18;
+    background:none;
+    color:#ff7a18;
+    border-radius:6px;
+}
+
+.hero-image{
+    width:45%;
+    position:relative;
+}
+
+.hero-image img{
+    width:100%;
+    position:relative;
+    z-index:2;
+}
+
+.circle{
+    width:350px;
+    height:350px;
+    background:#ff7a18;
+    border-radius:50%;
+    position:absolute;
+    bottom:20px;
+    right:20px;
+    z-index:1;
+}
+
+/* COMMON SECTION */
+section{
+    text-align:center;
+    padding:80px 0;
+}
+
+section h2 span{
+    color:#ff7a18;
+}
+
+section p{
+    color:#777;
+    margin:15px 0 40px;
+}
+
+/* TODO */
+.todo-cards{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+}
+
+.todo-card{
+    width:280px;
+    padding:30px;
+    background:#fff;
+    box-shadow:0 10px 30px rgba(0,0,0,0.08);
+    border-radius:10px;
+}
+
+/* DEALS */
+.deal-cards,
+.vacation-cards,
+.blog-cards{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+}
+
+.deal-card,
+.vac-card,
+.blog-card{
+    width:220px;
+}
+
+.deal-card img,
+.vac-card img,
+.blog-card img{
+    width:100%;
+    border-radius:10px;
+}
+
+/* SUBSCRIBE */
+.subscribe{
+    background:#ff7a18;
+    color:white;
+    margin:80px auto;
+    width:80%;
+    border-radius:20px;
+    padding:60px 20px;
+}
+
+.sub-box{
+    margin-top:30px;
+}
+
+.sub-box input{
+    padding:12px;
+    width:250px;
+    border:none;
+    border-radius:6px;
+}
+
+.sub-box button{
+    padding:12px 20px;
+    border:none;
+    background:white;
+    color:#ff7a18;
+    border-radius:6px;
+    margin-left:10px;
+}
+
+/* FOOTER */
+.footer{
+    display:flex;
+    justify-content:space-around;
+    padding:60px 0;
+    background:#f9f9f9;
+}
+
+.footer-col a{
+    display:block;
+    text-decoration:none;
+    color:#666;
+    margin:8px 0;
+}
+
+    </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+    <div class="logo">Trabook</div>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Destination</a>
+        <a href="#">Tour</a>
+        <a href="#">Blog</a>
+    </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="hero-container">
+        <div class="hero-text">
+            <h1>Get started your exciting <span>journey</span> with us.</h1>
+            <p>
+                A team of experienced tourism professionals will provide you with
+                the best advice and tips for your desire place.
+            </p>
+            <button>Discover Now</button>
+        </div>
+
+        <div class="hero-image">
+            <div class="circle"></div>
+            <img src="traveler.png" alt="Traveler">
+        </div>
+    </div>
+</section>
+
+<!-- THINGS TO DO -->
+<section class="todo">
+    <h2>Things you need <span>to do</span></h2>
+    <p>We ensure that you’ll embark on a perfectly planned, safe vacation.</p>
+
+    <div class="todo-cards">
+        <div class="todo-card">
+            <h3>Sign Up</h3>
+            <p>Completes all the work associated with planning and processing.</p>
+        </div>
+        <div class="todo-card">
+            <h3>Worth of Money</h3>
+            <p>After successful access then book from exclusive deals.</p>
+        </div>
+        <div class="todo-card">
+            <h3>Exciting Travel</h3>
+            <p>Start and explore a wide range of exciting travel experience.</p>
+        </div>
+    </div>
+</section>
+
+<!-- DEALS -->
+<section class="deals">
+    <h2>Exclusive <span>deals & discounts</span></h2>
+    <p>Discover our fantastic early booking discounts & start planning.</p>
+
+    <div class="deal-cards">
+        <div class="deal-card">
+            <img src="deal1.jpg">
+            <h4>Madrid</h4>
+            <span>$850</span>
+        </div>
+        <div class="deal-card">
+            <img src="deal2.jpg">
+            <h4>Firenze</h4>
+            <span>$750</span>
+        </div>
+        <div class="deal-card">
+            <img src="deal3.jpg">
+            <h4>Paris</h4>
+            <span>$699</span>
+        </div>
+        <div class="deal-card">
+            <img src="deal4.jpg">
+            <h4>London</h4>
+            <span>$850</span>
+        </div>
+    </div>
+</section>
+
+<!-- VACATION -->
+<section class="vacation">
+    <h2>Best <span>vacation plan</span></h2>
+    <p>Plan your perfect vacation with our travel agency.</p>
+
+    <div class="vacation-cards">
+        <div class="vac-card">
+            <img src="vac1.jpg">
+            <h4>Rome, Italy</h4>
+            <span>$5,42k</span>
+        </div>
+        <div class="vac-card">
+            <img src="vac2.jpg">
+            <h4>London, UK</h4>
+            <span>$2,42k</span>
+        </div>
+        <div class="vac-card">
+            <img src="vac3.jpg">
+            <h4>Osaka, Japan</h4>
+            <span>$5,42k</span>
+        </div>
+    </div>
+</section>
+
+<!-- BLOG -->
+<section class="blog">
+    <h2>Get updated with our <span>latest post</span></h2>
+
+    <div class="blog-cards">
+        <div class="blog-card">
+            <img src="blog1.jpg">
+            <p>The amazing difference a year of travelling.</p>
+        </div>
+        <div class="blog-card">
+            <img src="blog2.jpg">
+            <p>Travel for enough, you meet yourself.</p>
+        </div>
+        <div class="blog-card">
+            <img src="blog3.jpg">
+            <p>How to save money while visiting Africa.</p>
+        </div>
+        <div class="blog-card">
+            <img src="blog4.jpg">
+            <p>Reflections on 5 months of travel.</p>
+        </div>
+    </div>
+</section>
+
+<!-- SUBSCRIBE -->
+<section class="subscribe">
+    <h2>Subscribe and get exclusive <br> deals & offer</h2>
+    <div class="sub-box">
+        <input type="email" placeholder="Enter your mail">
+        <button>Subscribe</button>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="footer-col">
+        <h4>Company</h4>
+        <a href="#">About</a>
+        <a href="#">Careers</a>
+        <a href="#">Logistic</a>
+        <a href="#">Privacy & Policy</a>
+    </div>
+
+    <div class="footer-col">
+        <h4>Contact</h4>
+        <a href="#">Help / FAQ</a>
+        <a href="#">Press</a>
+        <a href="#">Affiliates</a>
+    </div>
+
+    <div class="footer-col">
+        <h4>More</h4>
+        <a href="#">Press Centre</a>
+        <a href="#">Our Blog</a>
+        <a href="#">Low fare tips<
